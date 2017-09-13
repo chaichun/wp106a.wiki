@@ -1,0 +1,1 @@
+[inform](https://github.com/cccnqu/wp106a/wiki)
