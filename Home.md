@@ -6,5 +6,5 @@
   * test and use.
   * markdown.
 # markdown
-* # =topic
-* * =list
+* (#) =topic
+* (*) =list
