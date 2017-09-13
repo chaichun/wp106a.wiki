@@ -1,4 +1,4 @@
-* 第一周上課
+# 第一周上課
 
 * Learn what is electron 
   * base on node.js and javascript.
