@@ -8,3 +8,5 @@
 # markdown
 * (#) =topic
 * (*) =list
+# 參考資料
+* [語法說明](http://markdown.tw/)
