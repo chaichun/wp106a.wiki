@@ -1,4 +1,4 @@
-* (1)(week1.md)
+* 第一周 (week1.md)
 * (2)(week2.md)
 * (3)(week3.md)
 * (4)(week4.md)
