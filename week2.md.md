@@ -4,11 +4,11 @@
 # 解說，main內
 * const {app, BrowserWindow} = require('electron')
 * // 等於以下
-` ` `
+```
 * // const electron = require('electron')
 * // const app= electron.app
 * // const BrowserWindow= electron.BrowserWindow
-` ` `
+```
 * function createWindow () 
 * {
 * var win = new BrowserWindow({width: 800, height: 600})
